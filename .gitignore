@@ -1,0 +1,71 @@
+# === C/C++ сборки ===
+build-debug/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+*.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+*.a
+*.so
+*.dylib
+*.lib
+*.dll
+*.exe
+
+# === Python ===
+.venv/
+venv/
+env/
+ENV/
+.env
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+pytest_cache/
+.tox/
+.coverage
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === Сервер NATS ===
+#nats-server
+#nats-server-*
+*.pid
+*.log
+*.pid
+*.port
+nats-data/
+
+# === Системные файлы ===
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Другое ===
+*.local
+*.bak
+*.tmp
+temp/
+tmp/
